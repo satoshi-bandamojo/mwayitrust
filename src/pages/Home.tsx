@@ -6,6 +6,7 @@ import { programs } from '../data/programs.ts'
 import type { Story } from '../types/index.ts'
 import LoadingState from '../components/ui/LoadingState.tsx'
 import ProgramImageSlides from '../components/shared/ProgramImageSlides.tsx'
+import redLogo from '../assets/red logo.png'
 
 const mobileHeroImages = [
   { src: '/hero_rotate/1.webp', alt: 'Mwayi Trust photo 1' },
@@ -56,7 +57,7 @@ const missionSnapshot = [
   },
 ]
 
-const featuredPrograms = ['vocational-training', 'homework-centre', 'girls-sponsorship'].flatMap((slug) =>
+const featuredPrograms = ['homework-centre', 'girls-sponsorship', 'vocational-training'].flatMap((slug) =>
   programs.filter((program) => program.slug === slug),
 )
 const coverImage = (story: Story) => story.cover_image || story.featured_image || story.image_url || ''
@@ -170,6 +171,9 @@ export default function Home() {
           />
         </div>
         <div className="hero-overlay" />
+        <div className="hero-logo-badge">
+          <img src={redLogo} alt="Mwayi Trust" />
+        </div>
         <div className="hero-content">
           <h1 className="hero-slogan">
             <span>Joining</span>

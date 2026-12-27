@@ -1,5 +1,4 @@
 import { ArrowUp, Mail, MapPin, Phone } from 'lucide-react'
-import logoBlue from '../../assets/logo_blue.png'
 
 const quickLinks = [
   { label: 'About', href: '/about' },
@@ -19,7 +18,7 @@ export default function Footer() {
     <footer className="footer-shell">
       <div className="footer-grid">
         <div className="footer-brand">
-          <img src={logoBlue} alt="Mwayi Trust logo" />
+          <h3>Mwayi Trust</h3>
           <p>Joining hands. Opening doors.</p>
         </div>
         <div>
